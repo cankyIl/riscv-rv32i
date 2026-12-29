@@ -11,7 +11,7 @@ SIM     ?= icarus
 TB      ?=
 OUT     := sim/out
 
-RTL     := $(sort $(wildcard rtl/*/*.sv))
+RTL     := $(sort $(wildcard rtl/common/*.sv))
 TBS     := $(basename $(notdir $(wildcard tb/tb_*.sv)))
 
 IVERILOG ?= iverilog
